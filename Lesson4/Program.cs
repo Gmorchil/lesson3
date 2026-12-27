@@ -32,30 +32,30 @@
 
             //დავალება 3
 
-            Random random = new Random();
-            int secretNumber = random.Next(1, 101);
+        //    Random random = new Random();
+        //    int secretNumber = random.Next(1, 101);
 
-            int number;
-            do
-            {Console.WriteLine("Please enter a number between 1 and 100: ");
-                if (!int.TryParse(Console.ReadLine(), out number) || number < 1 || number > 100)
-                {
-                    Console.WriteLine("Invalid input. Please enter a number between 1 and 100.");
-                    continue;
-                }
-                if (number < secretNumber)
-                {
-                    Console.WriteLine("Too low! Try again.");
-                }
-                else if (number > secretNumber)
-                {
-                    Console.WriteLine("Too high! Try again.");
-                }
-                else
-                {
-                    Console.WriteLine("Congratulations! You've guessed the secret number!");
-                }
-             } while (number != secretNumber);
-        }
+        //    int number;
+        //    do
+        //    {Console.WriteLine("Please enter a number between 1 and 100: ");
+        //        if (!int.TryParse(Console.ReadLine(), out number) || number < 1 || number > 100)
+        //        {
+        //            Console.WriteLine("Invalid input. Please enter a number between 1 and 100.");
+        //            continue;
+        //        }
+        //        if (number < secretNumber)
+        //        {
+        //            Console.WriteLine("Too low! Try again.");
+        //        }
+        //        else if (number > secretNumber)
+        //        {
+        //            Console.WriteLine("Too high! Try again.");
+        //        }
+        //        else
+        //        {
+        //            Console.WriteLine("Congratulations! You've guessed the secret number!");
+        //        }
+        //     } while (number != secretNumber);
+        //}
     }
 }
